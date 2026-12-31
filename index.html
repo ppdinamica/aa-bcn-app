@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8">
+<title>Maqueta dejardebeber.org</title>
+<meta name="claude:search" content="Maqueta interactiva de un sitio web de distrito de Alcohólicos Anónimos. Se navega por inicio, grupos, avisos, podcast y comités, y se cambia de rol para publicar avisos o editar los datos de un grupo. Azul y blanco y una puerta abierta ilustrada. Prototipo, mockup, sitio web.">
+<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1a33);--ink:light-dark(#10213d,#eaf1fc);--mut:light-dark(#4a5b78,#adbfdc);--deep:light-dark(#0b4aa2,#0d428f);--soft:light-dark(#e1edfc,#132c52);--line:light-dark(#bfd2ec,#2c4a78);--ac:#ffd257;--link:light-dark(#0b4aa2,#9cc6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0 0 12px;text-wrap:pretty}h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:800}h2{font-size:27px;line-height:1.15;font-weight:800}h3{font-size:19px;line-height:1.25}
+a{color:var(--link)}small,.m{color:var(--mut);font-size:15px}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+button,.b{font:600 16px/1.2 Figtree,sans-serif;min-height:44px;padding:11px 18px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.p{background:var(--ac);border-color:var(--ac);color:#10213d}
+input,select,textarea{font:16px Figtree,sans-serif;width:100%;min-height:44px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+label{display:block;font-weight:600;margin-bottom:14px}label input,label select,label textarea{margin-top:5px;font-weight:400}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.demo{background:var(--ac);color:#10213d;padding-block:9px}.demo .w{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.demo label{margin:0;display:flex;align-items:center;gap:8px;flex:0 1 380px;white-space:nowrap}.demo select{margin:0;background:#fff;color:#10213d;border-color:#fff}
+header{background:var(--deep);color:#fff}header .w{padding-block:14px 0}.logo{color:#fff;text-decoration:none;font-weight:800;font-size:22px}.logo span{font-weight:400;font-size:15px;display:block;color:#d5e5fb}
+nav{display:flex;gap:4px;overflow-x:auto;margin-top:8px}nav a{flex:none;color:#fff;text-decoration:none;padding:11px 12px;border-bottom:4px solid transparent}nav a.on{border-color:var(--ac);font-weight:600}
+</style>
+<div class="demo"><div class="w"><span><b>Maqueta.</b> Grupos, horarios y avisos de ejemplo.</span><label for="rol">Entrar como <select id="rol"></select></label></div></div>
+<header><div class="w"><a class="logo" href="#inicio">dejardebeber.org<span>Alcohólicos Anónimos, Distrito 14</span></a><nav id="nav" aria-label="Menú"></nav></div></header>
+<style>
+.hero{background:var(--deep);color:#fff;overflow:hidden}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}.hero .t{padding-block:44px 52px;align-self:center}.hero p{font-size:19px;max-width:32ch}.hero svg{display:block;width:100%;height:auto}
+.s{padding-block:36px}.soft{background:var(--soft)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.c{background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;align-items:flex-start}.c p{margin-bottom:10px}.c .r{margin-top:auto;padding-top:6px}
+.tag{font-size:14px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--ink)}.tag.s2{background:var(--deep);color:#fff}
+.van{border-top:1.5px solid var(--line);width:100%;padding-top:10px;margin:4px 0 8px;font-size:16px}.van ul{margin:4px 0 0;padding-left:20px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}.f{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}.f>*{flex:1 1 200px}
+.li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-bottom:1.5px solid var(--line)}
+details{border-bottom:1.5px solid var(--line);padding:6px 0}summary{cursor:pointer;font-weight:600;font-size:19px;padding:10px 0}
+footer{background:var(--deep);color:#fff;padding-block:28px}footer a{color:#fff}footer p{margin:0}
+dialog{border:0;border-radius:16px;padding:22px;width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}dialog::backdrop{background:#061226b0}.bub{background:#d6f5cf;color:#10213d;border-radius:14px 14px 2px 14px;padding:12px 14px;margin:12px 0 16px 30px}
+#toast{position:fixed;left:16px;right:16px;bottom:18px;margin:auto;width:fit-content;max-width:calc(100vw - 32px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;display:flex;gap:14px;align-items:center}#toast[hidden]{display:none}#toast button{min-height:44px;padding:8px 14px}
+@media(max-width:640px){.hero .w,.two{grid-template-columns:minmax(0,1fr);gap:0 }.hero .t{padding-block:30px 8px}.hero svg{max-width:340px;margin:auto}.two{gap:28px}}
+</style>
+<main id="v" tabindex="-1" style="outline:0"></main>
+<footer><div class="w r" style="justify-content:space-between"><p>Alcohólicos Anónimos, Distrito 14</p><p><a href="#servidores">Para servidores</a></p></div></footer>
+<dialog id="dlg" aria-label="Detalle"></dialog><div id="toast" role="status" hidden></div>
+<script>{
+const $=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const dia=n=>{const d=new Date();d.setDate(d.getDate()+n);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+const fecha=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'})};
+const COM={ip:['Información al Público','Lleva el mensaje a escuelas, empresas, medios e instituciones.','Pedir una plática'],ct:['Centros de Tratamiento y Accesibilidad','Lleva reuniones a clínicas y centros, y ayuda a quien tiene alguna barrera para llegar a un grupo.','Pedir apoyo'],li:['Literatura','Acerca los libros y folletos de AA a los grupos.','Preguntar por literatura'],pl:['Plenitud','Comité de Plenitud del distrito.','Escribir al comité']};
+const QUE=['Qué es AA','Quién es un alcohólico','Cómo ingresar a un grupo','Cómo funciona','Autodiagnóstico','Historia de AA'];
+const inicial=()=>({rol:'v',n:20,d:{},
+ g:['Nuevo Amanecer|Lunes a viernes|8:00 p. m.','Un Día a la Vez|Todos los días|7:00 p. m.','Esperanza|Lunes, miércoles y viernes|7:30 p. m.','Renacer|Martes y jueves|8:00 p. m.','Puerta Abierta|Todos los días|12:00 p. m.','Buena Voluntad|Sábado y domingo|10:00 a. m.','Serenidad|Lunes a sábado|6:00 p. m.'].map((x,i)=>{const [n,di,h]=x.split('|');return{id:i+1,n,di,h,dir:`Calle Ejemplo ${100+i*25}, Colonia Centro`}}),
+ a:[{id:1,de:'c-ip',pu:0,t:'Semana Nacional de Información en el Seguro Social',f:dia(12),h:'10:00',x:'Pondremos una mesa de información. Se necesitan servidores para cubrir la semana.',v:[{g:1,x:'Cubrimos el martes a las 10'},{g:3,x:'Llevamos folletos'}]},
+ {id:2,de:'g-2',pu:1,t:'Junta abierta de aniversario',f:dia(6),h:'19:00',x:'Pueden venir familiares y amigos. Habrá café.',v:[]},
+ {id:3,de:'c-ip',pu:1,t:'Plática abierta: qué es AA',f:dia(9),h:'18:00',x:'Para cualquier persona que quiera conocer cómo funciona un grupo.',v:[{g:5,x:'Ponemos el salón'}]},
+ {id:4,de:'c-ct',pu:0,t:'Taller para visitar centros de tratamiento',f:dia(16),h:'17:00',x:'Para compañeros que quieren empezar a servir en el comité.',v:[]},
+ {id:5,de:'c-li',pu:0,t:'Pedido de literatura del mes',f:dia(4),h:'20:00',x:'Último día para que cada grupo pase su pedido.',v:[]},
+ {id:6,de:'g-5',pu:1,t:'Nueva reunión de mediodía',f:dia(3),h:'12:00',x:'Una hora, para quien sale a comer o trabaja de noche.',v:[]},
+ {id:7,de:'c-pl',pu:0,t:'Reunión del comité',f:dia(-8),h:'19:00',x:'Reunión mensual del comité.',v:[]}]});
+let S=inicial(),borrado=null,tt;
+const G=id=>S.g.find(g=>g.id==id),de=k=>k[0]=='c'?'Comité de '+COM[k.slice(2)][0]:'Grupo '+G(k.slice(2)).n,liga=k=>k[0]=='c'?'#comite-'+k.slice(2):'#grupo-'+k.slice(2);
+const orden=l=>[...l].sort((a,b)=>a.f.localeCompare(b.f)),prox=()=>orden(S.a.filter(a=>a.f>=dia(0)));
+const hora=h=>{if(!h)return'';const [a,b]=h.split(':');return `, ${a%12||12}:${b} ${a<12?'a. m.':'p. m.'}`};
+const toast=(t,u)=>{$('#toast').innerHTML=`<span>${esc(t)}</span>${u?'<button data-a="undo">Deshacer</button>':''}`;$('#toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('#toast').hidden=true,u?8000:3500)};
+const card=a=>{const mio=S.rol==a.de,soyG=S.rol[0]=='g'&&S.rol!=a.de,ya=soyG&&a.v.some(v=>v.g==S.rol.slice(2));
+ return `<article class="c"><div class="r" style="margin:0 0 10px;padding:0"><span class="tag ${a.pu?'':'s2'}">${a.pu?'Público':'Servidores'}</span></div><h3>${esc(a.t)}</h3><p class="m"><b>${fecha(a.f)}${hora(a.h)}</b><br><a href="${liga(a.de)}">${esc(de(a.de))}</a></p><p>${esc(a.x)}</p>${a.v.length?`<div class="van"><b>Grupos que participan</b><ul>${a.v.map(v=>`<li><a href="#grupo-${v.g}">${esc(G(v.g).n)}</a>${v.x?': '+esc(v.x):''}</li>`).join('')}</ul></div>`:''}<div class="r">${soyG&&a.f>=dia(0)?`<button class="${ya?'':'p'}" data-a="${ya?'salir':'unir'}" data-i="${a.id}">${ya?'Ya no participamos':'Mi grupo participa'}</button>`:''}<button data-a="comp" data-i="${a.id}">Compartir</button>${mio?`<button data-a="del" data-i="${a.id}">Borrar</button>`:''}</div></article>`};
+const lista=(l,v)=>l.length?`<div class="g">${l.map(card).join('')}</div>`:`<p class="m">${v||'No hay avisos por ahora.'}</p>`;
+const gcard=g=>`<article class="c"><h3>${esc(g.n)}</h3><p>${esc(g.di)}<br><b>${esc(g.h)}</b></p><p class="m">${esc(g.dir)}</p><div class="r"><a class="b" href="#grupo-${g.id}">Ver grupo</a><button class="p" data-a="wa" data-i="${g.id}">Quiero ir</button></div></article>`;
+const sec=(h,c='')=>`<section class="s ${c}"><div class="w">${h}</div></section>`;
+const silla=(x,y,e)=>`<g transform="translate(${x} ${y}) scale(${e})"><path d="M0 0h34v36H0z" fill="#ffffff"/><path d="M22 0h12v36H22z" fill="#c9dcf6"/><path d="M-5 36h44v9H-5z" fill="#ffffff"/><path d="M-3 45h5v32h-5zM32 45h5v32h-5z" fill="#062a61"/></g>`;
+const puerta=`<svg viewBox="0 0 520 400" role="img" aria-label="Una puerta abierta con luz y sillas esperando"><defs><linearGradient id="lu" x2="0" y2="1"><stop stop-color="#fff3cf"/><stop offset="1" stop-color="#ffd59a"/></linearGradient></defs><path d="M0 312h520v88H0z" fill="#083a82"/><path d="M182 312h156l110 88H60z" fill="#e9b57f"/><path d="M168 42h184v270H168z" fill="#062a61"/><path d="M182 56h156v256H182z" fill="url(#lu)"/><path d="M182 262h156v50H182z" fill="#f2bd83"/>${silla(204,212,.72)}${silla(246,204,.72)}${silla(288,212,.72)}<path d="M338 56l92-26v322l-92-40z" fill="#5b9be8"/><path d="M352 74l62-17v112l-62 8zM352 194l62-6v128l-62-24z" fill="#3f82d6"/><circle cx="419" cy="196" r="6" fill="#ffd59a"/>${silla(70,268,1.25)}${silla(446,282,1.1)}</svg>`;
+const hero=()=>`<section class="hero"><div class="w"><div class="t"><h1>¿Quieres dejar de beber?</h1><p>No tienes que hacerlo solo. Hay un grupo cerca, es gratis y la puerta está abierta.</p><div class="r"><button class="p" data-a="wa">Escribir por WhatsApp</button><a class="b" href="#grupos">Encontrar un grupo</a></div></div>${puerta}</div></section>`;
+const P={
+ inicio:()=>hero()+sec(`<h2>Próximos avisos</h2>${lista(prox().filter(a=>a.pu).slice(0,3))}<p style="margin:18px 0 0"><a href="#avisos">Ver todos los avisos</a></p>`)+sec(`<h2>Conoce AA</h2><div class="r">${QUE.map((q,i)=>`<a class="b" href="#que-es" data-q="${i}">${q}</a>`).join('')}</div>`,'soft'),
+ 'que-es':()=>sec(`<h1>Qué es AA</h1><p>Aquí entran las secciones que ya tiene la página, con sus mismos textos.</p>${QUE.map((q,i)=>`<details ${S.q==i?'open':''}><summary>${q}</summary><p>${i==4?'Aquí va el cuestionario que ya tienen, para contestarlo en privado. No se guarda ninguna respuesta. Al final aparece el botón para encontrar un grupo.':'Aquí va el texto actual de esta sección, tal como está hoy.'}</p><p><a href="#grupos">Encontrar un grupo</a></p></details>`).join('')}`),
+ grupos:()=>sec(`<h1>Grupos</h1><div class="f"><input id="fq" type="search" aria-label="Buscar grupo" placeholder="Busca por nombre, día o colonia" value="${esc(S.d.fq)}"><button data-a="nac">Directorio nacional</button></div><div id="lg"></div>`),
+ avisos:()=>sec(`<h1>Avisos</h1><div class="f"><select id="fp" aria-label="Para quién"><option value="">Públicos y servidores</option><option value="1">Solo públicos</option><option value="0">Solo servidores</option></select><select id="fk" aria-label="Quién publica"><option value="">Todos los comités y grupos</option>${[...new Set(S.a.map(a=>a.de))].map(k=>`<option value="${k}">${esc(de(k))}</option>`).join('')}</select><select id="fh" aria-label="Fecha"><option value="">Próximos</option><option value="1">Ya pasaron</option></select></div><div id="la"></div>`),
+ podcast:()=>sec(`<h1>Podcast</h1><p>Los episodios se escuchan aquí mismo, sin salir de la página.</p>${['Mi primera junta','Qué pasa en una reunión','La familia también pregunta'].map((t,i)=>`<div class="li"><div><h3 style="margin:0">${t}</h3><small>Episodio de ejemplo</small></div><button data-a="play" aria-label="Escuchar ${t}">Escuchar</button></div>`).join('')}`),
+ distrito:()=>sec(`<h1>Distrito 14</h1><p>El comité de distrito une a los grupos y organiza el servicio.</p><div class="g">${Object.entries(COM).map(([k,c])=>`<article class="c"><h3>${c[0]}</h3><p>${c[1]}</p><div class="r"><a class="b" href="#comite-${k}">Ver comité</a></div></article>`).join('')}</div>`)+sec(`<h2>Para servidores</h2><p>Juntas, talleres y guardias. Cualquiera puede verlo, sin contraseña.</p><a class="b p" href="#servidores">Ver avisos de servidores</a>`,'soft'),
+ servidores:()=>sec(`<h1>Para servidores</h1><p>Lo que organizan los comités y en qué puede participar tu grupo.</p>${lista(prox().filter(a=>!a.pu))}`),
+ grupo:id=>{const g=G(id);if(!g)return P.grupos();const l=prox();return sec(`<p><a href="#grupos">Todos los grupos</a></p><h1>Grupo ${esc(g.n)}</h1><div class="two"><div><h3>Reuniones</h3><p>${esc(g.di)}, ${esc(g.h)}</p><h3>Dirección</h3><p>${esc(g.dir)}</p><div class="r"><button class="p" data-a="wa" data-i="${g.id}">Quiero ir a este grupo</button>${S.rol=='g-'+id?`<button data-a="edit" data-i="${g.id}">Editar datos</button>`:''}</div></div><div class="soft" style="border-radius:14px;min-height:170px;display:grid;place-content:center;text-align:center;padding:16px"><b>Mapa del grupo</b><small>Con botón de cómo llegar</small></div></div>`)+sec(`<h2>Avisos del grupo</h2>${lista(l.filter(a=>a.de=='g-'+id))}`,'soft')+sec(`<h2>En qué participa</h2>${lista(l.filter(a=>a.v.some(v=>v.g==id)),'Todavía no se apunta a ningún aviso.')}`)},
+ comite:k=>{const c=COM[k];if(!c)return P.distrito();return sec(`<p><a href="#distrito">Distrito 14</a></p><h1>${c[0]}</h1><p>${c[1]}</p><button class="p" data-a="sol" data-i="${k}">${c[2]}</button>`)+sec(`<h2>Avisos del comité</h2>${lista(prox().filter(a=>a.de=='c-'+k))}`,'soft')},
+ panel:()=>{const r=S.rol;if(r=='v')return sec('<h1>Mi panel</h1><p>Escoge arriba, en «Entrar como», un comité o un grupo.</p>');
+  const g=r[0]=='g'&&G(r.slice(2)),d=S.d;
+  return sec(`<h1>${esc(de(r))}</h1><div class="two"><form id="fa"><h2>Subir un aviso</h2><label>Título<input id="at" required maxlength="90" value="${esc(d.at)}"></label><div class="two" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:12px"><label>Fecha<input id="af" type="date" required value="${esc(d.af||dia(7))}"></label><label>Hora<input id="ah" type="time" value="${esc(d.ah||'19:00')}"></label></div><label>Para quién es<select id="ap"><option value="1">Público: cualquiera</option><option value="0" ${(d.ap??(g?'1':'0'))=='0'?'selected':''}>Servidores de AA</option></select></label><label>Detalle<textarea id="ax" rows="4" required maxlength="400">${esc(d.ax)}</textarea></label><p class="m">No pongas apellidos ni teléfonos personales.</p><button class="p">Publicar</button></form><div>${g?`<h2>Datos de mi grupo</h2><p><b>${esc(g.di)}, ${esc(g.h)}</b><br>${esc(g.dir)}</p><div class="r"><button data-a="edit" data-i="${g.id}">Editar datos</button><a class="b" href="#grupo-${g.id}">Ver mi página</a></div>`:`<h2>Mi comité</h2><p>${COM[r.slice(2)][1]}</p><a class="b" href="${liga(r)}">Ver mi página</a>`}</div></div>`)+(g?sec(`<h2>Avisos de los comités</h2><p>Apunta a tu grupo y no tienes que volver a escribir el aviso.</p>${lista(prox().filter(a=>a.de[0]=='c'))}`,'soft'):'')+sec(`<h2>Mis avisos</h2>${lista(orden(S.a.filter(a=>a.de==r)),'Todavía no subes avisos.')}`)}
+};
+const filtra=()=>{const q=$('#fq');if(q){const t=q.value.toLowerCase(),l=S.g.filter(g=>[g.n,g.di,g.dir,g.h].join(' ').toLowerCase().includes(t));$('#lg').innerHTML=l.length?`<div class="g">${l.map(gcard).join('')}</div>`:'<p>No encontramos un grupo con esa búsqueda.</p>'}
+ if($('#la')){const p=$('#fp').value,k=$('#fk').value,h=$('#fh').value;$('#la').innerHTML=lista(orden(S.a.filter(a=>(p===''||a.pu==p)&&(!k||a.de==k)&&(h?a.f<dia(0):a.f>=dia(0)))))}};
+const pinta=top=>{let h=location.hash.slice(1)||'inicio',[,b,i]=h.match(/^(grupo|comite)-(\w+)$/)||[];const pag=b||(P[h]?h:'inicio');
+ const on={grupo:'grupos',comite:'distrito',servidores:'distrito'}[pag]||pag;
+ $('#nav').innerHTML=[['inicio','Inicio'],['que-es','Qué es AA'],['grupos','Grupos'],['avisos','Avisos'],['podcast','Podcast'],['distrito','Distrito 14'],...(S.rol!='v'?[['panel','Mi panel']]:[])].map(([k,t])=>`<a href="#${k}" ${k==on?'class="on" aria-current="page"':''}>${t}</a>`).join('');
+ $('#rol').innerHTML=`<option value="v">Visitante</option><optgroup label="Comités">${Object.keys(COM).map(k=>`<option value="c-${k}">${COM[k][0]}</option>`).join('')}</optgroup><optgroup label="RSG de grupo">${S.g.map(g=>`<option value="g-${g.id}">${esc(g.n)}</option>`).join('')}</optgroup>`;$('#rol').value=S.rol;
+ $('#v').innerHTML=P[pag](i);filtra();if(top)scrollTo(0,0)};
+const abre=h=>{$('#dlg').innerHTML=h;if(!$('#dlg').open)$('#dlg').showModal()},cerrar='<button type="button" data-a="x">Cerrar</button>';
+const chat=id=>abre(`<h2>WhatsApp</h2><label>¿A quién le escribes?<select id="wq"><option value="">Oficina</option>${S.g.map(g=>`<option value="${g.id}" ${g.id==id?'selected':''}>${esc(g.n)}</option>`).join('')}</select></label><p>Se abre WhatsApp con este mensaje ya escrito:</p><div class="bub">Hola, quiero información para ir ${id?'al grupo '+esc(G(id).n):'a una reunión'}.</div>${cerrar}`);
+const acc={x:()=>$('#dlg').close(),wa:i=>chat(i),nac:()=>toast('Aquí se abre el directorio nacional que ya tienen.'),
+ play:(i,b)=>{b.textContent=b.textContent=='Escuchar'?'Pausar':'Escuchar'},
+ sol:k=>abre(`<h2>${COM[k][2]}</h2><p>Aquí se abre un mensaje para el Comité de ${COM[k][0]}, con el motivo ya escrito.</p>${cerrar}`),
+ comp:i=>{const a=S.a.find(a=>a.id==i);abre(`<h2>Compartir</h2><p>Así llega al WhatsApp del grupo:</p><div class="bub"><b>${esc(a.t)}</b><br>${fecha(a.f)}${hora(a.h)}<br>${esc(de(a.de))}<br>dejardebeber.org</div>${cerrar}`)},
+ del:i=>{const n=S.a.findIndex(a=>a.id==i);borrado=[n,S.a.splice(n,1)[0]];pinta();toast('Aviso borrado.',1)},
+ undo:()=>{if(borrado)S.a.splice(borrado[0],0,borrado[1]);borrado=null;$('#toast').hidden=true;pinta()},
+ salir:i=>{const a=S.a.find(a=>a.id==i);a.v=a.v.filter(v=>v.g!=S.rol.slice(2));pinta();toast('Tu grupo ya no aparece en ese aviso.')},
+ unir:i=>abre(`<form id="fu" data-i="${i}"><h2>Mi grupo participa</h2><label>¿Con qué van a ayudar? (opcional)<input id="ux" maxlength="100" placeholder="Cubrimos el jueves a las 5"></label><div class="r"><button class="p">Apuntar a mi grupo</button>${cerrar}</div></form>`),
+ edit:i=>{const g=G(i);abre(`<form id="fg" data-i="${i}"><h2>Grupo ${esc(g.n)}</h2><label>Días<input id="gd" required value="${esc(g.di)}"></label><label>Horario<input id="gh" required value="${esc(g.h)}"></label><label>Dirección<input id="gr" required value="${esc(g.dir)}"></label><div class="r"><button class="p">Guardar</button>${cerrar}</div></form>`)}};
+document.addEventListener('click',e=>{const q=e.target.closest('[data-q]');if(q)S.q=q.dataset.q;const b=e.target.closest('[data-a]');if(b)acc[b.dataset.a](b.dataset.i,b)});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,i=f.dataset.i,val=q=>$(q).value.trim();
+ if(f.id=='fa'){S.a.push({id:S.n++,de:S.rol,pu:+val('#ap'),t:val('#at'),f:val('#af'),h:val('#ah'),x:val('#ax'),v:[]});const pu=val('#ap')=='1';S.d={};pinta();toast(pu?'Publicado. Ya sale en Avisos y en tu página.':'Publicado. Ya sale en la sección de servidores y en tu página.')}
+ if(f.id=='fu'){S.a.find(a=>a.id==i).v.push({g:+S.rol.slice(2),x:val('#ux')});$('#dlg').close();pinta();toast('Listo. El aviso ya sale también en la página de tu grupo.')}
+ if(f.id=='fg'){Object.assign(G(i),{di:val('#gd'),h:val('#gh'),dir:val('#gr')});$('#dlg').close();pinta();toast('Datos guardados.')}});
+document.addEventListener('input',e=>{const t=e.target;if(/^(a[tfhpx]|fq)$/.test(t.id))S.d[t.id]=t.value;if(/^f[qpkh]$/.test(t.id))filtra();if(t.id=='wq')chat(t.value)});
+$('#rol').addEventListener('change',e=>{S.rol=e.target.value;S.d={};const h=S.rol=='v'?'#inicio':'#panel';if(location.hash==h)pinta(1);else location.hash=h});
+addEventListener('hashchange',()=>pinta(1));
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
+const start=d=>{if(d?.g)S=d;if(S.rol=='admin')S.rol='v';pinta()};hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
